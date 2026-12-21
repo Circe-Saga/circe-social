@@ -167,7 +167,7 @@ h1 em { color: var(--gold); }
 
 .bios {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   margin-block: clamp(3rem, 7vw, 6.5rem);
   border-block: 1px solid var(--rule);
 }
